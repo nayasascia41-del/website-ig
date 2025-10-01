@@ -1,0 +1,49 @@
+/* Foto Profil dengan Lingkaran Story */
+.story-ring {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  object-fit: cover;
+}
+
+/* Sorotan (Highlights) */
+.highlight-item img,
+.add-highlight {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.add-highlight {
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Feed Post */
+.feed-post img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.feed-post img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1/1; /* biar persegi kayak IG */
+  object-fit: cover;
+  display: block;
+}
